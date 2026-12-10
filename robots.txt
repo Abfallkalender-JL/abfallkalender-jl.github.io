@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abfallkalender-jl.github.io/sitemap.xml
